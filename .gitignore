@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.sqlite*
+*.db
+*.zip
+*.bak
+*.local.*
+.motor*/
+motor-data/
+legacy/
+.env*
+

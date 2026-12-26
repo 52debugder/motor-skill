@@ -1,0 +1,7 @@
+interface:
+  display_name: "电机助手"
+  short_description: "检索电机开发经验，排查控制与采样问题，复盘实验并衔接项目进度"
+  default_prompt: "使用 $motor 只读接手当前电机工程，核实基线，查找相似案例并列出下一步验证。"
+policy:
+  allow_implicit_invocation: true
+
