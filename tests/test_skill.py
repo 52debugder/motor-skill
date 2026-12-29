@@ -33,6 +33,7 @@ QUERIES = {
     "反向过零会卡顿": "SPD-002",
     "速度环一启动就很慢": "SPD-001",
     "低速测速周期波动": "SPD-003",
+    "改了转矩常数 Kt 后速度环零速抖动": "SPD-005",
     "切换到闭环停一下": "FOC-006",
     "电机到位很好但跟不上轨迹": "POS-001",
 }
@@ -55,7 +56,7 @@ class SkillTests(unittest.TestCase):
         blocks = find_case.FILE.read_text(encoding="utf-8").split("\n## ")[1:]
         cards = self.catalog
         self.assertEqual(len(blocks), len(cards))
-        self.assertEqual(len(cards), 43)
+        self.assertEqual(len(cards), 44)
         for key in cards:
             self.assertEqual(find_case.search(key.lower(), self.catalog), [key])
             self.assertIn("](", cards[key])
